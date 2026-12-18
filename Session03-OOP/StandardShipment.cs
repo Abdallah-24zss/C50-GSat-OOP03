@@ -4,6 +4,8 @@ namespace Session03_OOP
 {
     public class StandardShipment : Shipment
     {
+
+        // Uses the inherited EstimatedCost without overriding it :
         #region Constructor
 
         public StandardShipment(string trackingCode,

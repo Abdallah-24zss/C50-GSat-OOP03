@@ -73,6 +73,8 @@ namespace Session03_OOP
 
         public DeliveryAddress Destination { get; set; }
 
+
+        // Base cost calculation shared by all shipment types :
         public virtual decimal EstimatedCost
         {
             get

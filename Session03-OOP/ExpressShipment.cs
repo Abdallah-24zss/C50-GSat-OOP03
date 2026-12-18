@@ -26,6 +26,7 @@ namespace Session03_OOP
             }
         }
 
+        // Overrides the base cost to include the extra fee :
         public override decimal EstimatedCost
         {
             get
