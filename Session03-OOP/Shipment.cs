@@ -119,13 +119,18 @@ namespace Session03_OOP
                 DeliveryFee = newFee;
         }
 
-        public virtual void PrintShipment()
+        protected void PrintBasicDetails()
         {
             Console.WriteLine($"Tracking Code: {TrackingCode}");
             Console.WriteLine($"Description: {Description}");
             Console.WriteLine($"Weight: {Weight} KG");
             Console.WriteLine($"Delivery Fee: {DeliveryFee} EGP");
             Console.WriteLine($"Destination: {Destination.GetFullAddress()}");
+        }
+
+        public virtual void PrintShipment()
+        {
+            PrintBasicDetails();
             Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
         }
 

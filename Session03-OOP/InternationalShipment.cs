@@ -71,9 +71,13 @@ namespace Session03_OOP
         public override void PrintShipment()
         {
             Console.WriteLine("\nInternational Shipment");
-            base.PrintShipment();
+
+            PrintBasicDetails();
+
             Console.WriteLine($"Destination Country: {DestinationCountry}");
             Console.WriteLine($"Customs Fee: {CustomsFee} EGP");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
+
             Console.WriteLine("--------------------------------");
         }
 

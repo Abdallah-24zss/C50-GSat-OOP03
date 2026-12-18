@@ -56,8 +56,12 @@ namespace Session03_OOP
         public override void PrintShipment()
         {
             Console.WriteLine("\nExpress Shipment");
-            base.PrintShipment();
+
+            PrintBasicDetails();
+
             Console.WriteLine($"Extra Fee: {ExtraFee} EGP");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
+
             Console.WriteLine("--------------------------------");
         }
 
