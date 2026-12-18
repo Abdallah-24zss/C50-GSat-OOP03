@@ -80,7 +80,20 @@ namespace Session03_OOP
 
             Console.WriteLine("--------------------------------");
         }
+        #endregion
+
+
+        #region Part02 - Q9 - Sealed Method
+
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine("International Customs Report");
+            Console.WriteLine($"Tracking Code: {TrackingCode}");
+            Console.WriteLine($"Destination Country: {DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {CustomsFee} EGP");
+        }
 
         #endregion
+
     }
 }
