@@ -27,6 +27,25 @@
             // The overridden method to be executed is determined at runtime based on the actual type of the object.
 
             #endregion
+
+            #region Part01 - Q2
+
+            // (a): What is the purpose of the sealed keyword when applied to a class?
+
+            // It prevents other classes from inheriting from that class.
+
+
+            // (b): What is the difference between a sealed class and a sealed method?
+
+            // sealed class prevents inheritance from the class.
+            // sealed method prevents further overriding of an overridden method in derived classes.
+
+
+            // (c): Can a sealed method be overridden? Why?
+
+            // No, because the sealed keyword prevents further overriding of the method in derived classes.
+
+            #endregion
         }
     }
 }
