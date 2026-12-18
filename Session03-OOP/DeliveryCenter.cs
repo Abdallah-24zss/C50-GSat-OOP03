@@ -95,14 +95,16 @@ namespace Session03_OOP
             return false;
         }
 
+        // Dynamic Binding : The overridden method is selected at runtime based on the actual object type :
+
         public void PrintAllShipments()
         {
-            for (int i = 0; i < shipments.Length; i++)
+            foreach (Shipment? shipment in shipments)
             {
-                shipments[i]?.PrintShipment();
+                shipment?.PrintShipment();
             }
         }
-
+        
         #endregion
     }
 }
