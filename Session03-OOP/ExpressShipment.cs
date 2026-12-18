@@ -1,0 +1,65 @@
+﻿using System;
+
+namespace Session03_OOP
+{
+    public class ExpressShipment : Shipment
+    {
+        #region Fields
+
+        private decimal extraFee;
+
+        #endregion
+
+        #region Properties
+
+        public decimal ExtraFee
+        {
+            get
+            {
+                return extraFee;
+            }
+
+            set
+            {
+                if (value >= 0)
+                    extraFee = value;
+            }
+        }
+
+        public override decimal EstimatedCost
+        {
+            get
+            {
+                return base.EstimatedCost + ExtraFee;
+            }
+        }
+
+        #endregion
+
+        #region Constructor
+
+        public ExpressShipment(string trackingCode,
+            string description, decimal weight,
+            decimal deliveryFee, DeliveryAddress destination,
+            decimal extraFee)
+            : base(trackingCode, description, weight,
+                  deliveryFee, destination)
+        {
+            ExtraFee = extraFee;
+        }
+
+        #endregion
+
+        #region Methods
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("\nExpress Shipment");
+            base.PrintShipment();
+            Console.WriteLine($"Extra Fee: {ExtraFee} EGP");
+            Console.WriteLine("--------------------------------");
+        }
+
+        #endregion
+    }
+}
