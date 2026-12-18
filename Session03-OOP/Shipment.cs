@@ -71,6 +71,7 @@ namespace Session03_OOP
             }
         }
 
+        // Composition: Each shipment owns its own copy of the delivery address B: 
         public DeliveryAddress Destination { get; set; }
 
 
